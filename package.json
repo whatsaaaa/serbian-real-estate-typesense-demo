@@ -25,7 +25,7 @@
   "dependencies": {
     "@iconify-json/lucide": "^1.2.160",
     "@nuxt/ui": "~4.13.1",
-    "@whatsaaaa/design-system": "^1.1.0",
+    "@whatsaaaa/design-system": "^1.2.0",
     "@whatsaaaa/ui-vue": "^0.2.0",
     "nuxt": "^4.7.0",
     "tailwindcss": "^4.3.5",
