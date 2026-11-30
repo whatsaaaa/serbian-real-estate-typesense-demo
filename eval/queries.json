@@ -111,5 +111,66 @@
   {
     "query": "Dvoiposoban stan, Vračar, uknjižen, do 220k",
     "filter_by": "property_type:=`stan` && rooms:=2.5 && district:=`Vračar` && is_registered:=true && price_eur:<=220000"
+  },
+  {
+    "query": "stanovi na Dorćolu",
+    "filter_by": "property_type:=`stan` && neighbourhood:=`Dorćol`"
+  },
+  {
+    "query": "trosobni stan na vracaru",
+    "filter_by": "property_type:=`stan` && rooms:=3 && district:=`Vračar`"
+  },
+  {
+    "query": "dvosoban ili trosoban stan na Zvezdari",
+    "filter_by": "property_type:=`stan` && rooms:[2,3] && district:=`Zvezdara`"
+  },
+  {
+    "query": "stan na NBG bez lifta",
+    "filter_by": "property_type:=`stan` && district:=`Novi Beograd` && has_lift:=false"
+  },
+  {
+    "query": "stan na Banovom",
+    "filter_by": "property_type:=`stan` && neighbourhood:=`Banovo brdo`"
+  },
+  {
+    "query": "двособан стан у Земун пољу",
+    "filter_by": "property_type:=`stan` && rooms:=2 && neighbourhood:=`Zemun polje`"
+  },
+  {
+    "query": "najveći stan na Senjaku",
+    "filter_by": "property_type:=`stan` && neighbourhood:=`Senjak`",
+    "sort_by": "area_m2:desc"
+  },
+  {
+    "query": "stan na Novom Beogradu, CG, uknjižen, 60-80 kvadrata",
+    "filter_by": "property_type:=`stan` && district:=`Novi Beograd` && heating:=`centralno` && is_registered:=true && area_m2:[60..80]"
+  },
+  {
+    "query": "трособан стан у Новом Саду до 150к",
+    "filter_by": "property_type:=`stan` && rooms:=3 && city:=`Novi Sad` && price_eur:<=150000"
+  },
+  {
+    "query": "stan na Čukarici osim prizemlja",
+    "filter_by": "property_type:=`stan` && district:=`Čukarica` && floor:>0"
+  },
+  {
+    "query": "kuca na senjaku ili dedinju",
+    "filter_by": "property_type:=`kuća` && neighbourhood:=[`Senjak`,`Dedinje`]"
+  },
+  {
+    "query": "dvosobne stanove na Konjarniku",
+    "filter_by": "property_type:=`stan` && rooms:=2 && neighbourhood:=`Konjarnik`"
+  },
+  {
+    "query": "garsonjere u Bloku 21 i Bloku 23",
+    "filter_by": "property_type:=`stan` && rooms:=0.5 && neighbourhood:=[`Blok 21`,`Blok 23`]"
+  },
+  {
+    "query": "stan u Novom Sadu sa podnim grejanjem i terasom",
+    "filter_by": "property_type:=`stan` && city:=`Novi Sad` && heating:=`podno` && has_terrace:=true"
+  },
+  {
+    "query": "stan na Vracaru izmedju 150 i 250 hiljada",
+    "filter_by": "property_type:=`stan` && district:=`Vračar` && price_eur:[150000..250000]"
   }
 ]
