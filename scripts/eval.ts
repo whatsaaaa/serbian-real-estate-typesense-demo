@@ -60,6 +60,8 @@ let matched = 0
 for (const { test, expected } of expectations) {
   let result: string
   let generated = ''
+  // The time a visitor waits for the query: the LLM call and the search it runs
+  const start = performance.now()
   try {
     const actual = await searchListings(client, test.query)
     generated = describe(actual.understood)
@@ -85,13 +87,14 @@ for (const { test, expected } of expectations) {
       throw error
     }
   }
-  const line = `| ${test.query} | ${code(test.filter_by + (test.sort_by ? ` ; sort_by: ${test.sort_by}` : ''))} | ${code(generated)} | ${result.replaceAll('|', '\\|')} |`
+  const seconds = ((performance.now() - start) / 1000).toFixed(1)
+  const line = `| ${test.query} | ${code(test.filter_by + (test.sort_by ? ` ; sort_by: ${test.sort_by}` : ''))} | ${code(generated)} | ${result.replaceAll('|', '\\|')} | ${seconds} s |`
   rows.push(line)
   console.error(line)
 }
 
 console.log(`${matched} of ${queries.length} queries matched.\n`)
-console.log('| Query | Expected | Generated | Result |')
-console.log('| --- | --- | --- | --- |')
+console.log('| Query | Expected | Generated | Result | Time |')
+console.log('| --- | --- | --- | --- | --: |')
 console.log(rows.join('\n'))
 process.exitCode = matched === queries.length ? 0 : 1

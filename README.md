@@ -87,7 +87,7 @@ A district, such as Vračar, Zvezdara or Novi Beograd, matches every neighbourho
 
 ## The test set
 
-`eval/queries.json` holds 28 queries in Serbian, each with the filter it should produce. `pnpm eval` runs them against the live search, one Claude call each, and prints a Markdown table. A query matches when the filters Claude generated find the same listings as the expected filter, in the same order when the query asks for one, so Claude may write a filter its own way, as `rooms:3` for `rooms:=3`.
+`eval/queries.json` holds 43 queries in Serbian, each with the filter it should produce. `pnpm eval` runs them against the live search, one Claude call each, and prints a Markdown table. A query matches when the filters Claude generated find the same listings as the expected filter, in the same order when the query asks for one, so Claude may write a filter its own way, as `rooms:3` for `rooms:=3`.
 
 ## Working on it
 
