@@ -34,7 +34,7 @@
     "vue-router": "^5.5.3"
   },
   "devDependencies": {
-    "@types/node": "^24.19.2",
+    "@types/node": "^26.0.0",
     "@whatsaaaa/eslint-config": "^1.0.0",
     "@whatsaaaa/format-config": "^1.0.0",
     "@whatsaaaa/oxlint-config": "^1.0.0",
